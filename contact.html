@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Thread & Tone</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <!-- HEADER AND NAVIGATION -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            THREAD <span>&</span> TONE.
+        </a>
+
+        <nav class="navbar">
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About</a>
+
+            <a href="gallery.html">Gallery</a>
+
+            <a href="contact.html" class="active">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTACT PAGE BANNER -->
+
+    <section class="contact-banner">
+
+        <p class="eyebrow">WE ARE HERE FOR YOU</p>
+
+        <h1>Let's Talk.</h1>
+
+        <p>
+            Have a question, need assistance or want to
+            share your feedback? We'd love to hear from you.
+        </p>
+
+    </section>
+
+
+    <!-- MAIN CONTACT SECTION -->
+
+    <main class="contact-section">
+
+
+        <!-- LEFT SIDE CONTACT INFORMATION -->
+
+        <div class="contact-information">
+
+            <p class="eyebrow">GET IN TOUCH</p>
+
+            <h2>We'd Love to Hear From You.</h2>
+
+            <p class="contact-description">
+
+                At Thread & Tone, customer satisfaction
+                matters to us.
+
+                Whether you have questions about our
+                collections, product availability or
+                orders, our team is ready to assist you.
+
+            </p>
+
+
+            <div class="contact-detail">
+
+                <div class="contact-icon">✉</div>
+
+                <div>
+                    <h3>Email Address</h3>
+
+                    <p>info@threadandtone.com</p>
+                </div>
+
+            </div>
+
+
+            <div class="contact-detail">
+
+                <div class="contact-icon">☎</div>
+
+                <div>
+                    <h3>Phone Number</h3>
+
+                    <p>+94 77 123 4567</p>
+                </div>
+
+            </div>
+
+
+            <div class="contact-detail">
+
+                <div class="contact-icon">⌖</div>
+
+                <div>
+                    <h3>Our Location</h3>
+
+                    <p>Colombo, Sri Lanka</p>
+                </div>
+
+            </div>
+
+
+            <div class="contact-message">
+
+                <h3>STYLE STARTS WITH YOU.</h3>
+
+                <p>
+                    Your feedback helps us create
+                    better fashion experiences.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE CONTACT FORM -->
+
+        <div class="contact-form-container">
+
+            <div class="form-heading">
+
+                <p class="eyebrow">SEND US A MESSAGE</p>
+
+                <h2>Contact Form</h2>
+
+                <p>
+                    Complete the form below and let us
+                    know how we can help.
+                </p>
+
+            </div>
+
+
+            <form action="#" method="post">
+
+
+                <!-- CUSTOMER NAME -->
+
+                <div class="form-group">
+
+                    <label for="customer-name">
+                        Customer Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customer-name"
+                        name="customer_name"
+                        placeholder="Enter your full name"
+                        required>
+
+                </div>
+
+
+                <!-- EMAIL ADDRESS -->
+
+                <div class="form-group">
+
+                    <label for="customer-email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="customer-email"
+                        name="email"
+                        placeholder="example@email.com"
+                        required>
+
+                </div>
+
+
+                <!-- SUBJECT -->
+
+                <div class="form-group">
+
+                    <label for="subject">
+                        Subject
+                    </label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="Enter message subject"
+                        required>
+
+                </div>
+
+
+                <!-- PREFERRED CONTACT METHODS -->
+
+                <div class="form-group">
+
+                    <label>
+                        Preferred Contact Method
+                    </label>
+
+                    <p class="form-hint">
+                        Select one or more contact methods.
+                    </p>
+
+
+                    <div class="checkbox-group">
+
+                        <label class="checkbox-option">
+
+                            <input
+                                type="checkbox"
+                                name="contact_method[]"
+                                value="Email">
+
+                            <span>Email</span>
+
+                        </label>
+
+
+                        <label class="checkbox-option">
+
+                            <input
+                                type="checkbox"
+                                name="contact_method[]"
+                                value="Call">
+
+                            <span>Call</span>
+
+                        </label>
+
+
+                        <label class="checkbox-option">
+
+                            <input
+                                type="checkbox"
+                                name="contact_method[]"
+                                value="Text">
+
+                            <span>Text</span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PURPOSE OF INQUIRY -->
+
+                <div class="form-group">
+
+                    <label for="inquiry-purpose">
+                        Purpose of Inquiry
+                    </label>
+
+                    <select
+                        id="inquiry-purpose"
+                        name="inquiry_purpose"
+                        required>
+
+                        <option value="" disabled selected>
+                            Select your inquiry purpose
+                        </option>
+
+                        <option value="General Inquiry">
+                            General Inquiry
+                        </option>
+
+                        <option value="Order Status">
+                            Order Status
+                        </option>
+
+                        <option value="Product Inquiry">
+                            Product Inquiry
+                        </option>
+
+                        <option value="Feedback/Suggestions">
+                            Feedback/Suggestions
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- MESSAGE -->
+
+                <div class="form-group">
+
+                    <label for="message">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required></textarea>
+
+                </div>
+
+
+                <!-- FORM BUTTONS -->
+
+                <div class="form-buttons">
+
+                    <button
+                        type="reset"
+                        class="reset-button">
+
+                        RESET FORM
+
+                    </button>
+
+
+                    <button
+                        type="submit"
+                        class="submit-button">
+
+                        SUBMIT MESSAGE →
+
+                    </button>
+
+                </div>
+
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+
+            <div class="footer-brand">
+
+                <h2>THREAD <span>&</span> TONE.</h2>
+
+                <p>
+                    Wear your identity. Define your style.
+                    Fashion made for individuality.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>QUICK LINKS</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="gallery.html">Gallery</a>
+
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>CONTACT US</h3>
+
+                <p>Email: info@threadandtone.com</p>
+
+                <p>Phone: +94 77 123 4567</p>
+
+                <p>Location: Colombo, Sri Lanka</p>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="copyright">
+
+            <p>
+                &copy; 2026 Thread & Tone.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+</body>
+</html>
